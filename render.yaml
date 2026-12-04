@@ -11,6 +11,8 @@ services:
       - key: SECRET_KEY
         generateValue: true
       - key: CORS_ORIGINS
-        value: https://your-app.vercel.app
+        value: http://localhost:5173
+      - key: CORS_ORIGIN_REGEX
+        value: https://careslot.*\.vercel\.app
       - key: SEED_DEMO
         value: "true"

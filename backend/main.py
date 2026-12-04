@@ -22,6 +22,8 @@ origins = [o.strip() for o in os.getenv("CORS_ORIGINS", "http://localhost:5173")
 app.add_middleware(
     CORSMiddleware,
     allow_origins=origins,
+    # e.g. https://careslot.*\.vercel\.app to also allow Vercel preview URLs
+    allow_origin_regex=os.getenv("CORS_ORIGIN_REGEX") or None,
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
