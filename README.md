@@ -2,10 +2,15 @@
 
 A full stack appointment booking app. Patients browse doctors, see free slots and book them. Doctors publish their availability and confirm or cancel bookings.
 
-**Live demo:** _add your Vercel link here_ · **API docs:** _add your Render link here_/docs
+**Live demo:** https://careslot-pi.vercel.app · **API docs:** https://careslot-api-cyrp.onrender.com/docs
 
-![Doctors list](docs/screenshots/doctors.png)
-![Doctor dashboard](docs/screenshots/dashboard.png)
+> The backend runs on Render's free plan and sleeps when idle, so the first request can take about a minute.
+
+| Find a doctor | Book a slot |
+|---|---|
+| ![Doctors list](docs/screenshots/doctors.png) | ![Doctor slots](docs/screenshots/slots.png) |
+| **My appointments** | **Doctor dashboard** |
+| ![My appointments](docs/screenshots/appointments.png) | ![Doctor dashboard](docs/screenshots/dashboard.png) |
 
 ## Features
 
