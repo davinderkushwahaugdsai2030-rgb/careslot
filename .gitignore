@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.db
+
+# Node
+node_modules/
+dist/
+
+# Env files (never commit secrets)
+.env
+.env.local
+.env.*.local
+
+.DS_Store
